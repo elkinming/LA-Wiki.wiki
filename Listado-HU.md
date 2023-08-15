@@ -13,15 +13,17 @@
 | HU201: Consultar y visualizar los servicios asociados a una casa | 7 h
 | HU202: Crear y asociar nuevos servicios | 7 h
 | HU203: Modificar la información de los servicios existentes | 7 h
+| HU204: Eliminar un servicio registrado | 7 h
 
 
 ## HU300 - Gestionar los cálculos y las liquidaciones hechas para cada servicio publico registrado
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
 | HU301: Consultar y visualizar las liquidaciones previas| 7 h
-| HU301: Crear una nueva liquidación | 14 h
-| HU301: Editar una liquidación existente | 7 h
-| HU301: Imprimir los comprobantes de una liquidación | 14 h
+| HU302: Crear una nueva liquidación | 14 h
+| HU303: Editar una liquidación existente | 7 h
+| HU304: Imprimir los comprobantes de una liquidación | 14 h
+| HU305: Eliminar una liquidación existente | 7 h
 
 
 ## HU400 - Actividades Transversales
