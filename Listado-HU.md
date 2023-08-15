@@ -38,14 +38,3 @@
 | HU409: Inicializacion del proyecto para la creacion de cloud functions Firebase | 2 h
 
 
-
-
-
-
-
-
-
-Configuración del repositorio para despliegues automáticos a GitHub Pages
-
-
-
